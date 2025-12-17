@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+requests
+matplotlib
+scipy
+streamlit-autorefresh
+
+mlflow
